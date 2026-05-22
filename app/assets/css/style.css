@@ -1,0 +1,111 @@
+/* Variabel Warna Utama */
+:root {
+    --bg-gray: #f4f5f7;
+    --primary-purple: #6366f1;
+    --light-purple: #e0e7ff;
+    --lilac: #e9d5ff;
+    --primary-blue: #0284c7; 
+    --light-blue: #e0f2fe;
+    --primary-pink: #db2777;
+    --light-pink: #fce7f3;
+    --dark-text: #1e1b4b;
+}
+
+body {
+    background-color: var(--bg-gray);
+    color: var(--dark-text);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.main-title {
+    color: var(--primary-purple);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* Layout Grid Kartu & Dashboard */
+.wadah-grid-kartu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.custom-card, .menu-card {
+    border: none;
+    border-radius: 20px;
+    background: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.menu-card {
+    padding: 2rem;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    border: 1px solid #e5e7eb;
+}
+
+.custom-card:hover, .menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(99, 102, 241, 0.12) !important;
+}
+
+/* Gradasi Warna Kartu */
+.card-purple { background: linear-gradient(135deg, #4f46e5, #6366f1); }
+.card-mixed  { background: linear-gradient(135deg, #6366f1, #0284c7); }
+.card-blue   { background: linear-gradient(135deg, #0284c7, #4f46e5); }
+.card-purple, .card-mixed, .card-blue { padding: 1.75rem; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+.icon-box {
+    width: 60px; height: 60px;
+    background-color: var(--light-purple);
+    color: var(--primary-purple);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.5rem auto; font-size: 1.5rem;
+}
+
+/* Navigasi & Tabel */
+.navbar-custom {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+.table-container {
+    background: #ffffff; border-radius: 20px; border: 1px solid #f3f4f6;
+}
+
+.table th {
+    color: #64748b !important; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; padding: 1.25rem 1.5rem;
+}
+
+.table td { padding: 1.25rem 1.5rem; border-bottom: 1px solid #f1f5f9; }
+
+/* Tombol & Badge */
+.badge-divisi {
+    background-color: var(--lilac) !important; color: var(--blue) !important;
+    font-weight: 600; padding: 0.5rem 0.8rem; border-radius: 10px; font-size: 0.8rem;
+}
+
+.badge-delete {
+    background-color: var(--light-pink) !important; color: var(--primary-pink) !important;
+    font-weight: 600; padding: 0.5rem 0.8rem; border-radius: 10px; font-size: 0.8rem;
+}
+
+.btn-purple { 
+    background: linear-gradient(135deg, #4f46e5, #6366f1); 
+    color: white; 
+    border-radius: 12px; 
+    font-weight: 600; 
+}
+
+.btn-action-edit { 
+    background-color: var(--light-purple); color: #4f46e5; 
+    font-weight: 600; 
+}
+
+.btn-action-hapus { 
+    background-color: var(--light-pink); 
+    color: var(--primary-pink); 
+    font-weight: 600; 
+}
